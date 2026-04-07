@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brickz Navbar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/Style.css">
+
+  <style>
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== PART 1: Top Bar ===== -->
+  <div class="top-bar bg-warning py-2 px-2">
+    <div class="container-fluid">
+      <div class="row align-items-center">
+
+        <!-- Left Side -->
+        <div class="col-md-6">
+
+          <i class="fa fa-angle-right"></i>
+          Have a Project In Mind?
+          <a href="#">Contact With Us</a>
+        </div>
+
+        <!-- Right Side-->
+        <div class="col-md-6 text-md-end contact-info">
+          <i class="fa fa-phone"></i> Call us: +990 123 456 789
+          &nbsp;|&nbsp;
+          <i class="fa fa-envelope"></i> Send mail: brickzconstruction@gmail.com
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!--PART 2: Main Navbar -->
+  <nav class="main-navbar navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container-fluid">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <span>⬡</span> Brickz<span>»</span>
+      </a>
+
+      <!-- Hamburger for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+
+        <!-- Right Side Icons -->
+        <div class="d-flex align-items-center">
+          <button class="btn btn-warning d-flex align-items-center gap-2">
+            <span class="arrow-icon d-flex align-items-center justify-content-center">
+              <i class="fa fa-arrow-up-right-from-square"></i>
+            </span>
+            Get Free Quote
+          </button>
+          <i class="fa fa-search icon-btn icon1"></i>
+          <i class="fa fa-bars icon-btn icon"></i>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section position-relative overflow-hidden ">
+
+    <!-- VIDEO -->
+    <video autoplay muted loop class="position-absolute h-100 w-100 object-fit-cover">
+      <source src="./Video/Construction.mp4" type="video/mp4">
+    </video>
+
+    <div class="position-absolute top-0 start-0 h-100 w-100 d-flex align-items-center">
+      <div class="container">
+
+        <!-- CONTENT BOX -->
+        <div class="content-box p-5">
+          <label class="card-subheading letter-spacin">Award Winning Construction Company</label>
+          <h1 class="heaing fw-500">Build Strong Industrial Construction</h1>
+          <h5 class="card-subheadingTow">We believe that every business is uniquids our approach.</h5>
+
+          <!-- BUTTON -->
+          <a class="btn btn-warning" href="#">Your Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="logo-section bg-white py-4 overflow-hidden">
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+
+        <!-- Original logos -->
+        <span class="logo-item">⬡ Access</span>
+        <span class="logo-item">⬡ TalentQL</span>
+        <span class="logo-item">⬡ Lendsqr</span>
+        <span class="logo-item">⬡ Produqtedge</span>
+        <span class="logo-item">⬡ Access</span>
+        <span class="logo-item">⬡ Cowrywise</span>
+
+        <!-- Duplicate logos — infinite effect এর জন্য -->
+        <span class="logo-item">⬡ Access</span>
+        <span class="logo-item">⬡ TalentQL</span>
+        <span class="logo-item">⬡ Lendsqr</span>
+        <span class="logo-item">⬡ Produqtedge</span>
+        <span class="logo-item">⬡ Access</span>
+        <span class="logo-item">⬡ Cowrywise</span>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="card-section py-5">
+    <div class="container">
+
+      <!-- Heading -->
+      <section class="card-section py-5">
+        <div class="container">
+
+          <!-- Heading -->
+          <div class="row">
+            <div class="col-12 text-center mb-5">
+              <p class="top-text">PATHWAYS WE OFFER</p>
+              <h1 class="fw-bold">Industrial Construction Services</h1>
+              <p class="paragraph">From life and health to auto and business,
+                we offer customized plans that fit your lifestyle</p>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="row">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+              <div class="border position-relative rounded overflow-hidden">
+                <img class="card-image img-fluid w-100" src="./Images/pexels-asadphoto-24245326.jpg">
+                <div class="p-4">
+                  <h5 class="fw-bold">Warehouse Development</h5>
+                  <p>Partnerships, we ensure that your application is handled with the utmost care and.</p>
+                  <a href="#" class="text-dark fw-bold">More Details ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+              <div class="border rounded overflow-hidden">
+                <img class="img-fluid w-100" src="./Images/services-thumb-16.webp">
+                <div class="p-4">
+                  <h5 class="fw-bold">Project Management</h5>
+                  <p>Partnerships, we ensure that your application is handled with the utmost care and.</p>
+                  <a href="#" class="text-dark fw-bold">More Details ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+              <div class="border rounded overflow-hidden">
+                <img class="img-fluid w-100" src="./Images/services-thumb-16.webp">
+                <div class="p-4">
+                  <h5 class="fw-bold">Electrical & Plumbing</h5>
+                  <p>Partnerships, we ensure that your application is handled with the utmost care and.</p>
+                  <a href="#" class="text-dark fw-bold">More Details ↗</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT  -->
+
+      <section class="about-card py-5">
+        <div class="container">
+          <div class="row align-items-center">
+
+            <!-- LEFT -->
+            <div class="col-md-6">
+              <label>ABOUT INDUSTRIAL CONSTRUCTION</label>
+              <h2>Construction For Strong Industrial Foundation</h2>
+              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facilis qui voluptates vel obcaecati?</p>
+              <ul class="check-list">
+                <li>Regulatory Investigations</li>
+                <li>Competitive Work Analysis</li>
+                ...
+              </ul>
+              <a class="btn btn-warning" href="#">Get Start Now ↗</a>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="col-md-6 position-relative">
+              <img src="./Images/about-thumb-06.webp" class="img img-fluid h-100">
+              
+              <!-- yellow card - position absolute -->
+              <div class="yellow-card position-absolute">
+                <span class="contact-text ">Contact Our Expertise</span>
+                <h3 class="contact-details">We provide the best services to ensuring your outstanding growth Lorem ipsum
+                  dolor sit.</h3>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Success Section -->
+
+      <section class="success-section py-5">
+        <div class="container">
+          <div class="success-wrapper">
+            <div class="row fw-bold">
+
+              <div class="col-md-3 text-center">
+                <div class="success-card">
+                  <span class="head">25.5k</span>
+                </div>
+                <span class="text">Projects Completed</span>
+              </div>
+
+              <div class="col-md-3 text-center">
+                <div class="success-card">
+                  <span class="head">25.5k</span>
+                </div>
+                <span class="text">Projects Completed</span>
+              </div>
+
+              <div class="col-md-3 text-center">
+                <div class="success-card">
+                  <span class="head">25.5k</span>
+                </div>
+                <span class="text">Projects Completed</span>
+              </div>
+
+              <div class="col-md-3 text-center">
+                <div class="success-card">
+                  <span class="head">25.5k</span>
+                </div>
+                <span class="text">Projects Completed</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- PROJECT SECTION -->
+      <section class="project-section  py-5">
+        <div class="container">
+
+
+          <span class="project-head d-flex align items-center justify-content-center">Our Future Project</span>
+          <h2 class="project-title fw-bold d-flex align items-center justify-content-center">Our Project Excellence</h2>
+        </div>
+      </section>
+
+      <!-- Portfolio Area Start -->
+
+     <section class="portfolio-area py-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 py-3">
+        <div class="portfolio-card position-relative overflow-hidden rounded">
+          <img class="img-fluid w-100 portfolio-img" src="./Images/portfolio-thumb-01.webp">
+          <div class="portfolio-overlay p-4">
+            <h5 class="text-white fw-bold">Sunrise Residency</h5>
+            <hr class="border-warning opacity-100">
+            <p class="text-white">This project reflects our commitment to quality construction, efficient project.</p>
+            <a href="#" class="text-white fw-bold">Read More ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 py-3">
+        <div class="portfolio-card position-relative overflow-hidden rounded">
+          <img class="img-fluid w-100 portfolio-img" src="./Images/portfolio-thumb-02.webp">
+          <div class="portfolio-overlay p-4">
+            <h5 class="text-white fw-bold">Harmony Homes</h5>
+            <hr class="border-warning opacity-100">
+            <p class="text-white">This project reflects our commitment to quality construction, efficient project.</p>
+            <a href="#" class="text-white fw-bold">Read More ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 py-3">
+        <div class="portfolio-card position-relative overflow-hidden rounded">
+          <img class="img-fluid w-100 portfolio-img" src="./Images/portfolio-thumb-03.webp">
+          <div class="portfolio-overlay p-4">
+            <h5 class="text-white fw-bold">Urban Heights</h5>
+            <hr class="border-warning opacity-100">
+            <p class="text-white">This project reflects our commitment to quality construction, efficient project.</p>
+            <a href="#" class="text-white fw-bold">Read More ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 py-3">
+        <div class="portfolio-card position-relative overflow-hidden rounded">
+          <img class="img-fluid w-100 portfolio-img" src="./Images/portfolio-thumb-04.webp">
+          <div class="portfolio-overlay p-4">
+            <h5 class="text-white fw-bold">Green Valley</h5>
+            <hr class="border-warning opacity-100">
+            <p class="text-white">This project reflects our commitment to quality construction, efficient project.</p>
+            <a href="#" class="text-white fw-bold">Read More ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 py-3">
+        <div class="portfolio-card position-relative overflow-hidden rounded">
+          <img class="img-fluid w-100 portfolio-img" src="./Images/portfolio-thumb-05 (1).webp">
+          <div class="portfolio-overlay p-4">
+            <h5 class="text-white fw-bold">Steel Structure</h5>
+            <hr class="border-warning opacity-100">
+            <p class="text-white">This project reflects our commitment to quality construction, efficient project.</p>
+            <a href="#" class="text-white fw-bold">Read More ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 py-3">
+        <div class="portfolio-card position-relative overflow-hidden rounded">
+          <img class="img-fluid w-100 portfolio-img" src="./Images/portfolio-thumb-05.webp">
+          <div class="portfolio-overlay p-4">
+            <h5 class="text-white fw-bold">Industrial Park</h5>
+            <hr class="border-warning opacity-100">
+            <p class="text-white">This project reflects our commitment to quality construction, efficient project.</p>
+            <a href="#" class="text-white fw-bold">Read More ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
